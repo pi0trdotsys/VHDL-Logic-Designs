@@ -33,4 +33,4 @@ Contributions are welcome! Please submit a pull request with a description of yo
 Stable / low activity
 
 ## License
-MIT — see [LICENSE](LICENSE)
+MIT - see [LICENSE](LICENSE)
